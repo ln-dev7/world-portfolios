@@ -12,6 +12,16 @@ const bjData: CountryData[] = [
     },
   },
   {
+    name: "Bobby Orphé HOUESSINON",
+    link: "https://bobby-orphe.com",
+    tags: ["Backend", "DevOps", "Frontend"],
+    socials: {
+      twitter: "bobbyorphe",
+      github: "Orphe-H",
+      linkedin: "bobby-orphé-houessinon-a8b967207",
+    },
+  },
+  {
     name: "Jordan Vitou",
     link: "https://www.jordan-vitou.me/",
     tags: ["Fullstack", "Mobile"],
